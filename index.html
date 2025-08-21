@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>⏳ Countdown Timer</h1>
+      <div class="input-group">
+        <input type="number" id="minutes" placeholder="Minutes" min="0" />
+        <input type="number" id="seconds" placeholder="Seconds" min="0" />
+        <button id="startBtn">Start</button>
+      </div>
+
+      <div class="progress-wrapper">
+        <svg class="progress-ring" width="200" height="200">
+          <circle
+            class="progress-ring__circle"
+            stroke="white"
+            stroke-width="100"
+            fill="transparent"
+            r="90"
+            cx="200"
+            cy="200"
+          />
+        </svg>
+        <div class="timer-display" id="timerDisplay">00:00</div>
+      </div>
+
+      <div class="message" id="doneMessage">� Time's Up! 🎉</div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
